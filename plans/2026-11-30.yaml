@@ -1,0 +1,43 @@
+# Roadmap sync plan: DroneTM thermal imagery mapping + recent field features
+#
+# Review process:
+#   - Set `approved: true` when done, then:
+#       node scripts/apply.js plans/2026-11-30.yaml            # dry run (default)
+#       node scripts/apply.js plans/2026-11-30.yaml --apply    # write to Linear
+#
+# Sources: Sam's notes (2026-11-30), drone-tm feat/thermal-flightplans branch,
+#          drone-tm releases 2026.13.0 to 2026.15.0, Linear state on 2026-11-30.
+#
+# Quarters: "2026-Q4" -> start 2026-10-01 / target 2026-12-31, resolution "quarter".
+# Statuses: Backlog | Planned | In Progress | Completed | Canceled
+
+version: 1
+approved: true
+team: TECH
+
+changes:
+
+  - id: dtm-new-1
+    op: create_project
+    name: "DroneTM: thermal imagery mapping and processing"
+    description: "Thermal projects in DroneTM: flight plans for the DJI Mavic 3T and Mavic 3T Advanced, and processing of thermal photos through ScaleODM into temperature maps (°C), e.g. for urban heat mapping."
+    lead: Sam Woodcock
+    status: In Progress
+    startQuarter: 2026-Q4
+    targetQuarter: 2026-Q4
+    issues:
+      - TECH-1225   # Support for thermal imagery processing via DroneTM pipeline (drone-tm#842)
+      - TECH-1117   # Implement a pipeline for processing thermal imagery (ScaleODM#5)
+    move: true      # TECH-1117 is currently in "DroneTM: city-scale processing workflow"
+    why: >-
+      Not previously on the roadmap. Built in 2026-Q4 for urban heat mapping in Freetown,
+      finishing in December and shipping in DroneTM 2026.16.0.
+
+  - id: dtm-1
+    op: link_issues
+    project: "DroneTM: improvements to drone operator experience in the field"
+    issues:
+      - TECH-1148   # Create interactive flight checklist in popup (drone-tm#924, released 2026.13.0)
+    why: >-
+      Shipped in 2026.13.0 / 2026.14.0 (checklist with weather and daylight warnings) but not
+      linked to any roadmap project.
