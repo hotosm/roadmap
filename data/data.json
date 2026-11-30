@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T08:01:22.588Z",
-  "itemCount": 46,
+  "generatedAt": "2026-11-30T20:00:24.714Z",
+  "itemCount": 47,
   "items": [
     {
       "id": "95ff0877-2c0a-421e-960c-fe7e646b7470",
@@ -604,6 +604,48 @@
               {
                 "url": "https://github.com/hotosm/drone-tm/issues/790",
                 "title": "#790 Scraped DEM should be clipped to a buffered AOI, reducing file size",
+                "sourceType": "github"
+              }
+            ]
+          }
+        },
+        {
+          "id": "5dbb035d-fcd3-4f50-bcbe-04887f940411",
+          "identifier": "TECH-1148",
+          "title": "Create interactive flight checklist in popup",
+          "priority": 0,
+          "state": {
+            "name": "Done",
+            "type": "completed"
+          },
+          "assignee": null,
+          "labels": {
+            "nodes": [
+              {
+                "name": "docs"
+              },
+              {
+                "name": "enhancement"
+              },
+              {
+                "name": "effort:medium"
+              },
+              {
+                "name": "priority:low"
+              },
+              {
+                "name": "frontend"
+              },
+              {
+                "name": "repo:drone-tm"
+              }
+            ]
+          },
+          "attachments": {
+            "nodes": [
+              {
+                "url": "https://github.com/hotosm/drone-tm/issues/787",
+                "title": "#787 Create interactive flight checklist in popup",
                 "sourceType": "github"
               }
             ]
@@ -2158,39 +2200,6 @@
           }
         },
         {
-          "id": "3fe0e6bf-ded4-4291-a7b7-4ff7b748c82a",
-          "identifier": "TECH-1117",
-          "title": "Implement a pipeline for processing thermal imagery",
-          "priority": 0,
-          "state": {
-            "name": "Done",
-            "type": "completed"
-          },
-          "assignee": null,
-          "labels": {
-            "nodes": [
-              {
-                "name": "documentation"
-              },
-              {
-                "name": "enhancement"
-              },
-              {
-                "name": "repo:scaleodm"
-              }
-            ]
-          },
-          "attachments": {
-            "nodes": [
-              {
-                "url": "https://github.com/hotosm/ScaleODM/issues/5",
-                "title": "#5 Implement a pipeline for processing thermal imagery",
-                "sourceType": "github"
-              }
-            ]
-          }
-        },
-        {
           "id": "d60ef56d-c728-4b30-9d7e-45dfa37c22f8",
           "identifier": "TECH-1033",
           "title": "Implement split-merge processing",
@@ -2390,6 +2399,79 @@
       ]
     },
     {
+      "id": "8b343854-8709-4283-a4df-0dab9c4f42fd",
+      "title": "DroneTM: thermal imagery mapping and processing",
+      "category": "imagery",
+      "group": "Roadmap item",
+      "summary": "Thermal projects in DroneTM: flight plans for the DJI Mavic 3T and Mavic 3T Advanced, and processing of thermal photos through ScaleODM into temperature maps (°C), e.g. for urban heat mapping.",
+      "status": "In progress",
+      "owner": "Sam Woodcock",
+      "startDate": "2026-10-01T00:00:00.000Z",
+      "targetDate": "2026-12-31T00:00:00.000Z",
+      "issues": [
+        {
+          "id": "4e64db5a-aef2-4207-97f3-c4e7e551bdd1",
+          "identifier": "TECH-1225",
+          "title": "Feature Request: Support for Thermal Imagery Processing via Drone TM Pipeline",
+          "priority": 0,
+          "state": {
+            "name": "Backlog",
+            "type": "backlog"
+          },
+          "assignee": null,
+          "labels": {
+            "nodes": [
+              {
+                "name": "repo:drone-tm"
+              }
+            ]
+          },
+          "attachments": {
+            "nodes": [
+              {
+                "url": "https://github.com/hotosm/drone-tm/issues/842",
+                "title": "#842 Feature Request: Support for Thermal Imagery Processing via Drone TM Pipeline",
+                "sourceType": "github"
+              }
+            ]
+          }
+        },
+        {
+          "id": "3fe0e6bf-ded4-4291-a7b7-4ff7b748c82a",
+          "identifier": "TECH-1117",
+          "title": "Implement a pipeline for processing thermal imagery",
+          "priority": 0,
+          "state": {
+            "name": "Done",
+            "type": "completed"
+          },
+          "assignee": null,
+          "labels": {
+            "nodes": [
+              {
+                "name": "documentation"
+              },
+              {
+                "name": "enhancement"
+              },
+              {
+                "name": "repo:scaleodm"
+              }
+            ]
+          },
+          "attachments": {
+            "nodes": [
+              {
+                "url": "https://github.com/hotosm/ScaleODM/issues/5",
+                "title": "#5 Implement a pipeline for processing thermal imagery",
+                "sourceType": "github"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "6119985b-ad08-4a4d-a6bc-2dd5ab0df56e",
       "title": "DroneTM: easy to use and manage without tech team support",
       "category": "imagery",
@@ -2406,8 +2488,8 @@
           "title": "Can't easily match project/task to entries in the processing page",
           "priority": 0,
           "state": {
-            "name": "Backlog",
-            "type": "backlog"
+            "name": "Done",
+            "type": "completed"
           },
           "assignee": null,
           "labels": {
