@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T20:00:24.714Z",
+  "generatedAt": "2026-12-07T08:01:17.202Z",
   "itemCount": 47,
   "items": [
     {
@@ -2415,8 +2415,8 @@
           "title": "Feature Request: Support for Thermal Imagery Processing via Drone TM Pipeline",
           "priority": 0,
           "state": {
-            "name": "Backlog",
-            "type": "backlog"
+            "name": "Done",
+            "type": "completed"
           },
           "assignee": null,
           "labels": {
@@ -6300,7 +6300,9 @@
             "name": "Backlog",
             "type": "backlog"
           },
-          "assignee": null,
+          "assignee": {
+            "name": "Anil Raj Rimal"
+          },
           "labels": {
             "nodes": [
               {
